@@ -2,57 +2,56 @@
 
 # 👋 Hi, I'm Mostafa Allam
 
-### Full-Stack Developer | Angular & ASP.NET Core
+### Frontend Engineer | Angular Specialist | Future ASP.NET Core Developer
 
-Building scalable, high-performance web applications with Angular, ASP.NET Core, and modern software architecture principles.
+Building scalable, high-performance web applications with modern Angular technologies.
 
-\<p>
-&#x20; \<a href="mailto\:mostafa.allam.de\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)">
-&#x20; \</a>
 
-&#x20; \<a href="[https://linkedin.com/in/mostafa-allam-b588a8a7](https://linkedin.com/in/mostafa-allam-b588a8a7)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge\&logo=linkedin)">
-&#x20; \</a>
 
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mo0olto&style=for-the-badge](https://komarev.com/ghpvc/?username=mo0olto\&style=for-the-badge)"/>
-\</p>
+<p>
+  <a href="mailto:mostafa.allam.de@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
+  </a>
 
-\</div>
+  <a href="https://linkedin.com/in/mostafa-allam-b588a8a7">
+    <img src="https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge&logo=linkedin">
+  </a>
 
----
+  <img src="https://komarev.com/ghpvc/?username=mo0olto&style=for-the-badge"/>
 
-\<p align="center">
+</p> 
 
-\<img src="[https://img.shields.io/badge/Angular-Expert-DD0031?style=for-the-badge&logo=angular](https://img.shields.io/badge/Angular-Expert-DD0031?style=for-the-badge\&logo=angular)"/>
 
-\<img src="[https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge\&logo=typescript)"/>
+</div>
 
-\<img src="[https://img.shields.io/badge/RxJS-Advanced-B7178C?style=for-the-badge&logo=reactivex](https://img.shields.io/badge/RxJS-Advanced-B7178C?style=for-the-badge\&logo=reactivex)"/>
 
-\<img src="[https://img.shields.io/badge/Signals-Angular-red?style=for-the-badge](https://img.shields.io/badge/Signals-Angular-red?style=for-the-badge)"/>
+--- 
 
-\<img src="[https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge](https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge)"/>
+<p align="center">
 
-\<img src="[https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge&logo=dotnet](https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge\&logo=dotnet)"/>
+<img src="https://img.shields.io/badge/Angular-Expert-DD0031?style=for-the-badge&logo=angular"/>
 
-\<img src="[https://img.shields.io/badge/C%23-Backend-239120?style=for-the-badge&logo=csharp](https://img.shields.io/badge/C%23-Backend-239120?style=for-the-badge\&logo=csharp)"/>
+<img src="https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript"/>
 
-\<img src="[https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver](https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge\&logo=microsoftsqlserver)"/>
+<img src="https://img.shields.io/badge/RxJS-Advanced-B7178C?style=for-the-badge&logo=reactivex"/>
 
-\</p>
+<img src="https://img.shields.io/badge/Signals-Angular-red?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/.NET-Learning-512BD4?style=for-the-badge&logo=.net"/>
+
+</p>
+
+
 
 # 🚀 About Me
 
-💻 Full-Stack Developer focused on Angular and ASP.NET Core
+💻 Frontend Engineer specialized in Angular
 
 🔥 Passionate about building scalable Enterprise Applications
 
-⚙️ Developing backend applications using C# and ASP.NET Core
-
-🗄️ Working with SQL Server and Entity Framework Core
-
-🏗️ Interested in Clean Architecture, SOLID Principles & Software Design
+📚 Currently learning ASP.NET Core & Clean Architecture
 
 ⚡ Interested in Software Architecture, Performance & System Design
 
@@ -60,34 +59,32 @@ Building scalable, high-performance web applications with Angular, ASP.NET Core,
 
 🌍 From Egypt 🇪🇬
 
+
+
+
+
+
 ---
 
 # 🛠 Tech Stack
 
 ## Frontend
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap)"/>
-\</p>
+<p>
 
-- Angular 17–21
-- TypeScript & JavaScript
-- Angular Signals
-- RxJS
-- NgRx
-- Reactive Forms
-- Angular SSR
-- PrimeNG
-- Tailwind CSS
-- Nx Monorepo
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap"/>
+
+</p>
 
 ---
 
 ## State Management
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=rxjs](https://skillicons.dev/icons?i=rxjs)"/>
-\</p>
+<p>
+
+<img src="https://skillicons.dev/icons?i=rxjs"/>
+
+</p>
 
 - Angular Signals
 - RxJS
@@ -95,76 +92,43 @@ Building scalable, high-performance web applications with Angular, ASP.NET Core,
 
 ---
 
-## Backend Development
+## Backend (Learning)
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=dotnet,cs](https://skillicons.dev/icons?i=dotnet,cs)"/>
-\</p>
+<p>
 
-- C#
-- Object-Oriented Programming (OOP)
-- ASP.NET Core
-- ASP.NET Core Web API
-- MVC Architecture
-- Entity Framework Core
-- LINQ
-- Dependency Injection
-- RESTful APIs
-- Authentication & Authorization
-- Backend Business Logic
+<img src="https://skillicons.dev/icons?i=dotnet,cs"/>
 
----
-
-## Database & Data Access
-
-\<p> \<img src="[https://skillicons.dev/icons?i=sqlserver](https://skillicons.dev/icons?i=sqlserver)"/> \</p>
-
-- Microsoft SQL Server
-- Relational Database Design
-- Entity Framework Core
-- Code First Approach
-- Database Relationships
-- Fluent API
-- LINQ Queries
+</p>
 
 ---
 
 ## Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm,docker](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm,docker)"/>
-\</p>
+<p>
 
-- Git & GitHub
-- Visual Studio
-- VS Code
-- Cursor
-- Postman
-- NPM
-- Docker
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm"/>
+
+</p>
 
 ---
 
 ## Other Technologies
 
+
+
+
 - PrimeNG
 - Nx Monorepo
 - Angular SSR
+
 - REST APIs
-- SignalR
-- JWT Authentication
-- HTTP Interceptors
-- Clean Architecture
-- SOLID Principles
-- Repository & Service Patterns
-- Dependency Injection
 - Offline First Architecture
 - Progressive Web Apps (PWA)
 - AI Integration
 - Responsive Design
 - Component Libraries
 - Performance Optimization
-- System Design
+
 
 ---
 
@@ -218,20 +182,27 @@ Building scalable, high-performance web applications with Angular, ASP.NET Core,
 
 # 📊 GitHub Stats
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto\&theme=tokyonight)" alt="stats"/>   \<a href="[https://github.com/mo0olto](https://github.com/mo0olto)">     \<img height="180" src="[https://streak-stats.demolab.com?user=mo0olto&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mo0olto\&theme=tokyonight\&hide_border=true)" alt="streak"/>   \</a>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto&theme=tokyonight" alt="stats"/>
+  <a href="https://github.com/mo0olto">
+    <img height="180" src="https://streak-stats.demolab.com?user=mo0olto&theme=tokyonight&hide_border=true" alt="streak"/>
+  </a>
 
-\</div>
+</div>
 
-\<div align="center">
-&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto\&theme=tokyonight)" alt="top languages"/>
-&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto\&theme=tokyonight)" alt="top languages by commit"/>
-\</div>
+<div align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto&theme=tokyonight" alt="top languages"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto&theme=tokyonight" alt="top languages by commit"/>
+</div>
 
 ---
 
 # 📈 Contribution Graph
+
+[![Mostafa's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mo0olto&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+
 
 
 
@@ -239,24 +210,23 @@ Building scalable, high-performance web applications with Angular, ASP.NET Core,
 
 # 🐍 Contribution Snake
 
-\<p align="center">
+<p align="center">
 
-\<img src="[https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg)"/>
+<img src="https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg"/>
 
-\</p>
+
+</p>
 
 ---
 
-# 🎯 2027 Goals
+# 🎯 2026 Goals
 
-- ✅ Master Angular 22+
-- Deepen ASP.NET Core Development
-- Master Entity Framework Core and SQL Server
-- Build Production-grade Full-Stack Applications
-- Deepen my understanding of Clean Architecture
-- Improve System Design skills
-- Explore Docker and Backend Deployment
-- Contribute to Open Source
+- ✅ Master Angular 21+
+- ✅ Become ASP.NET Core Full Stack Developer
+- ✅ Learn Clean Architecture
+- ✅ Learn System Design
+- ✅ Build Production-grade SaaS Applications
+- ✅ Contribute to Open Source
 
 ---
 
@@ -266,12 +236,19 @@ Building scalable, high-performance web applications with Angular, ASP.NET Core,
 
 – John Johnson
 
+
+
+
+
+
+
+
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Thanks for visiting my profile ❤️
 
 ⭐ Don't forget to star the repositories if you like them.
 
-\</div>
+</div>
