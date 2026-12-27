@@ -2,10 +2,9 @@
 
 # 👋 Hi, I'm Mostafa Allam
 
-### Frontend Engineer | Angular Specialist | Future ASP.NET Core Developer
+### Full-Stack Developer | Angular & ASP.NET Core
 
-Building scalable, high-performance web applications with modern Angular technologies.
-
+Building scalable, high-performance web applications using Angular, ASP.NET Core, and modern software architecture principles.
 
 
 <p>
