@@ -90,7 +90,7 @@ Building scalable, high-performance web applications with modern Angular technol
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=angular,rexjs,ts,js,html,css,sass,tailwind,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=angular,rxjs,ts,js,html,css,sass,tailwind,bootstrap,cursor"/>
 
 </p>
 
@@ -113,7 +113,7 @@ Building scalable, high-performance web applications with modern Angular technol
 ## Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,visualstudio,sqlserver,docker"/>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,visualstudio,docker"/>
 </p>
 
 ---
