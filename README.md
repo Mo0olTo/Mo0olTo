@@ -1,85 +1,123 @@
+&#x20;\<div align="center">
+
 # 👋 Hi, I'm Mostafa Allam
 
 ### Full-Stack Developer | Angular & ASP.NET Core
 
-Building scalable, maintainable, and high-performance web applications using **Angular, ASP.NET Core, and modern software architecture principles.**
+Building scalable, high-performance web applications with Angular, ASP.NET Core, and modern software architecture principles.
 
-\<p align="center">
+\<p>
 &#x20; \<a href="mailto\:mostafa.allam.de\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)">
 &#x20; \</a>
+
 &#x20; \<a href="[https://linkedin.com/in/mostafa-allam-b588a8a7](https://linkedin.com/in/mostafa-allam-b588a8a7)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mostafa%20Allam-blue?style=for-the-badge\&logo=linkedin)">
 &#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mo0olto&style=for-the-badge](https://komarev.com/ghpvc/?username=mo0olto\&style=for-the-badge)" />
+
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=mo0olto&style=for-the-badge](https://komarev.com/ghpvc/?username=mo0olto\&style=for-the-badge)"/>
 \</p>
+
+\</div>
 
 ---
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Angular-Advanced-DD0031?style=for-the-badge&logo=angular](https://img.shields.io/badge/Angular-Advanced-DD0031?style=for-the-badge\&logo=angular)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Advanced-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Advanced-3178C6?style=for-the-badge\&logo=typescript)" />
-&#x20; \<img src="[https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge&logo=dotnet](https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge\&logo=dotnet)" />
-&#x20; \<img src="[https://img.shields.io/badge/C%23-Backend%20Development-239120?style=for-the-badge&logo=csharp](https://img.shields.io/badge/C%23-Backend%20Development-239120?style=for-the-badge\&logo=csharp)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver](https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge\&logo=microsoftsqlserver)" />
+
+\<img src="[https://img.shields.io/badge/Angular-Expert-DD0031?style=for-the-badge&logo=angular](https://img.shields.io/badge/Angular-Expert-DD0031?style=for-the-badge\&logo=angular)"/>
+
+\<img src="[https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge\&logo=typescript)"/>
+
+\<img src="[https://img.shields.io/badge/RxJS-Advanced-B7178C?style=for-the-badge&logo=reactivex](https://img.shields.io/badge/RxJS-Advanced-B7178C?style=for-the-badge\&logo=reactivex)"/>
+
+\<img src="[https://img.shields.io/badge/Signals-Angular-red?style=for-the-badge](https://img.shields.io/badge/Signals-Angular-red?style=for-the-badge)"/>
+
+\<img src="[https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge](https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge)"/>
+
+\<img src="[https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge&logo=dotnet](https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge\&logo=dotnet)"/>
+
+\<img src="[https://img.shields.io/badge/C%23-Backend-239120?style=for-the-badge&logo=csharp](https://img.shields.io/badge/C%23-Backend-239120?style=for-the-badge\&logo=csharp)"/>
+
+\<img src="[https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver](https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge\&logo=microsoftsqlserver)"/>
+
 \</p>
 
 # 🚀 About Me
 
-- 💻 Full-Stack Developer focused on Angular and ASP.NET Core.
-- 🅰️ Building modern frontend applications with Angular 17–21.
-- ⚙️ Developing backend applications using C# and ASP.NET Core.
-- 🗄️ Working with SQL Server, Entity Framework Core, and relational database design.
-- 🏗️ Interested in Clean Architecture, SOLID principles, and software design patterns.
-- 🔄 Experienced with REST APIs, state management, and frontend-backend integration.
-- ⚡ Passionate about performance, scalability, and maintainable code.
-- 🤖 Exploring AI integration into modern web applications.
-- 🌍 Based in Egypt 🇪🇬
+💻 Full-Stack Developer focused on Angular and ASP.NET Core
+
+🔥 Passionate about building scalable Enterprise Applications
+
+⚙️ Developing backend applications using C# and ASP.NET Core
+
+🗄️ Working with SQL Server and Entity Framework Core
+
+🏗️ Interested in Clean Architecture, SOLID Principles & Software Design
+
+⚡ Interested in Software Architecture, Performance & System Design
+
+🤖 Building AI-powered applications
+
+🌍 From Egypt 🇪🇬
 
 ---
 
 # 🛠 Tech Stack
 
-## 🎨 Frontend Development
+## Frontend
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap)"/>
+\</p>
 
 - Angular 17–21
 - TypeScript & JavaScript
-- Angular Signals & RxJS
-- NgRx State Management
+- Angular Signals
+- RxJS
+- NgRx
 - Reactive Forms
 - Angular SSR
-- PrimeNG & Tailwind CSS
+- PrimeNG
+- Tailwind CSS
 - Nx Monorepo
-- Component-Based Architecture
-- Performance Optimization
 
 ---
 
-## ⚙️ Backend Development
+## State Management
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=dotnet,cs](https://skillicons.dev/icons?i=dotnet,cs)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=rxjs](https://skillicons.dev/icons?i=rxjs)"/>
+\</p>
 
-- C# & Object-Oriented Programming
+- Angular Signals
+- RxJS
+- NgRx
+
+---
+
+## Backend Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=dotnet,cs](https://skillicons.dev/icons?i=dotnet,cs)"/>
+\</p>
+
+- C#
+- Object-Oriented Programming (OOP)
 - ASP.NET Core
 - ASP.NET Core Web API
 - MVC Architecture
 - Entity Framework Core
 - LINQ
-- RESTful API Development
 - Dependency Injection
+- RESTful APIs
 - Authentication & Authorization
 - Backend Business Logic
-- Clean Architecture
 
 ---
 
-## 🗄️ Database & Data Access
+## Database & Data Access
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=sqlserver](https://skillicons.dev/icons?i=sqlserver)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=sqlserver](https://skillicons.dev/icons?i=sqlserver)"/> \</p>
 
 - Microsoft SQL Server
 - Relational Database Design
@@ -91,45 +129,41 @@ Building scalable, maintainable, and high-performance web applications using **A
 
 ---
 
-## 🔄 State Management & Communication
+## Tools
 
-- Angular Signals
-- RxJS
-- NgRx
-- REST APIs
-- SignalR
-- HTTP Interceptors
-- JWT Authentication
-
----
-
-## 🧰 Tools & Development Environment
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm,docker](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm,docker)"/>
+\</p>
 
 - Git & GitHub
 - Visual Studio
-- Cursor
 - VS Code
+- Cursor
 - Postman
 - NPM
-- Docker (Exploring)
-- AI-Assisted Development
+- Docker
 
 ---
 
-# 🏗 Architecture & Engineering Interests
+## Other Technologies
 
+- PrimeNG
+- Nx Monorepo
+- Angular SSR
+- REST APIs
+- SignalR
+- JWT Authentication
+- HTTP Interceptors
 - Clean Architecture
 - SOLID Principles
 - Repository & Service Patterns
 - Dependency Injection
-- Feature-Based Architecture
-- Facade Pattern
-- Modular Application Design
-- Scalable REST API Design
-- Offline-First Applications
+- Offline First Architecture
 - Progressive Web Apps (PWA)
+- AI Integration
+- Responsive Design
+- Component Libraries
+- Performance Optimization
 - System Design
 
 ---
@@ -138,52 +172,62 @@ Building scalable, maintainable, and high-performance web applications using **A
 
 ## 🏋️ Fitness Management System
 
-**Angular 21 • Signals • PrimeNG • Tailwind CSS**
+> Angular 21 • Signals • PrimeNG • Tailwind CSS v4
 
-A modern fitness management platform.
+✔ Authentication
 
-- Authentication
-- AI Fitness Assistant
-- Class Booking
-- Responsive Dashboard
-- Modern Angular Architecture
+✔ AI Fitness Assistant
+
+✔ Class Booking
+
+✔ Responsive UI
 
 ---
 
 ## 🍽 Smart Restaurant POS Dashboard
 
-**Angular 21 • Signals • RxJS • Offline-First Architecture**
+> Angular 21 • Signals • RxJS • Offline First
 
-A restaurant POS dashboard with real-time order management.
+✔ Kitchen Monitoring
 
-- Live Kitchen Monitoring
-- Real-Time Order Management
-- AI Order Assistant
-- Offline Queue & Auto Synchronization
-- Dashboard Analytics
-- Local Caching
+✔ AI Order Assistant
+
+✔ Live Orders
+
+✔ Offline Queue
+
+✔ Dashboard Analytics
 
 ---
 
 ## 📚 Course Management Dashboard
 
-**Angular 21 • TypeScript • PrimeNG**
+> Angular 21
 
-A dashboard for managing courses and educational content.
+✔ CRUD
 
-- CRUD Operations
-- Search & Filtering
-- Reusable Components
-- Data Management
-- Responsive UI
+✔ Search
+
+✔ Filters
+
+✔ Reusable Components
+
+✔ PrimeNG
 
 ---
 
-# 📊 GitHub Statistics
+# 📊 GitHub Stats
 
-\<div align="center">   \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto\&theme=tokyonight)" alt="GitHub Stats" />   \<a href="[https://github.com/mo0olto](https://github.com/mo0olto)">     \<img height="180" src="[https://streak-stats.demolab.com?user=mo0olto&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mo0olto\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />   \</a> \</div>
+\<div align="center">
 
-\<div align="center">   \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto\&theme=tokyonight)" alt="Top Languages" />   \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto\&theme=tokyonight)" alt="Most Used Languages" /> \</div>
+&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo0olto\&theme=tokyonight)" alt="stats"/>   \<a href="[https://github.com/mo0olto](https://github.com/mo0olto)">     \<img height="180" src="[https://streak-stats.demolab.com?user=mo0olto&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mo0olto\&theme=tokyonight\&hide_border=true)" alt="streak"/>   \</a>
+
+\</div>
+
+\<div align="center">
+&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mo0olto\&theme=tokyonight)" alt="top languages"/>
+&#x20; \<img height="180" src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mo0olto\&theme=tokyonight)" alt="top languages by commit"/>
+\</div>
 
 ---
 
@@ -196,21 +240,23 @@ A dashboard for managing courses and educational content.
 # 🐍 Contribution Snake
 
 \<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
+
+\<img src="[https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mo0olto/mo0olto/output/github-contribution-grid-snake-dark.svg)"/>
+
 \</p>
 
 ---
 
 # 🎯 2027 Goals
 
-- Build production-ready Full-Stack applications using Angular & ASP.NET Core.
-- Deepen my understanding of Clean Architecture and SOLID principles.
-- Master Entity Framework Core and advanced SQL.
-- Develop scalable RESTful APIs.
-- Explore Docker and backend deployment.
-- Improve System Design and Software Engineering skills.
-- Integrate AI capabilities into full-stack applications.
-- Contribute to Open Source projects.
+- ✅ Master Angular 22+
+- Deepen ASP.NET Core Development
+- Master Entity Framework Core and SQL Server
+- Build Production-grade Full-Stack Applications
+- Deepen my understanding of Clean Architecture
+- Improve System Design skills
+- Explore Docker and Backend Deployment
+- Contribute to Open Source
 
 ---
 
@@ -218,7 +264,7 @@ A dashboard for managing courses and educational content.
 
 > "First, solve the problem. Then, write the code."
 
-— John Johnson
+– John Johnson
 
 ---
 
@@ -226,6 +272,6 @@ A dashboard for managing courses and educational content.
 
 ### Thanks for visiting my profile ❤️
 
-⭐ Feel free to explore my repositories and connect with me!
+⭐ Don't forget to star the repositories if you like them.
 
 \</div>
