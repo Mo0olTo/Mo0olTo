@@ -39,7 +39,23 @@ Building scalable, high-performance web applications with modern Angular technol
 
 <img src="https://img.shields.io/badge/NgRx-State%20Management-BA2BD2?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/.NET-Learning-512BD4?style=for-the-badge&logo=.net"/>
+<img src="https://img.shields.io/badge/.NET-Learning-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/ASP.NET%20Core-Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/C%23-Learning-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Entity%20Framework%20Core-ORM-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/SQL%20Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/REST%20API-Backend-009688?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LINQ-C%23-239120?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/SignalR-Real%20Time-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Visual%20Studio-IDE-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
 
 </p>
 
@@ -47,11 +63,13 @@ Building scalable, high-performance web applications with modern Angular technol
 
 # 🚀 About Me
 
-💻 Frontend Engineer specialized in Angular
+💻 Full-Stack Developer focused on Angular & ASP.NET Core
 
 🔥 Passionate about building scalable Enterprise Applications
 
-📚 Currently learning ASP.NET Core & Clean Architecture
+⚙️ Building backend applications with C# and ASP.NET Core
+
+🏗️ Learning Clean Architecture and software design principles
 
 ⚡ Interested in Software Architecture, Performance & System Design
 
@@ -72,7 +90,7 @@ Building scalable, high-performance web applications with modern Angular technol
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap"/>
+<img src="https://skillicons.dev/icons?i=angular,rexjs,ts,js,html,css,sass,tailwind,bootstrap"/>
 
 </p>
 
@@ -92,12 +110,10 @@ Building scalable, high-performance web applications with modern Angular technol
 
 ---
 
-## Backend (Learning)
+## Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=dotnet,cs"/>
-
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,visualstudio,sqlserver,docker"/>
 </p>
 
 ---
@@ -105,29 +121,30 @@ Building scalable, high-performance web applications with modern Angular technol
 ## Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm"/>
-
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,npm,docker"/>
 </p>
 
 ---
 
 ## Other Technologies
 
-
-
-
 - PrimeNG
 - Nx Monorepo
 - Angular SSR
-
-- REST APIs
+- RESTful APIs
+- SignalR
+- JWT Authentication
+- Clean Architecture
+- SOLID Principles
+- Repository & Service Patterns
+- Dependency Injection
 - Offline First Architecture
 - Progressive Web Apps (PWA)
 - AI Integration
 - Responsive Design
 - Component Libraries
 - Performance Optimization
+- System Design
 
 
 ---
@@ -219,14 +236,22 @@ Building scalable, high-performance web applications with modern Angular technol
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
-- ✅ Master Angular 21+
-- ✅ Become ASP.NET Core Full Stack Developer
-- ✅ Learn Clean Architecture
-- ✅ Learn System Design
-- ✅ Build Production-grade SaaS Applications
-- ✅ Contribute to Open Source
+- 🚀 Build Production-ready Full-Stack SaaS Applications
+- 🚀 Master Entity Framework Core and SQL Server
+- 🚀 Build Secure RESTful APIs with JWT Authentication
+- 📡 Implement Real-time Features using SignalR
+- 🏗️ Deepen my understanding of Software Architecture & System Design
+- 🧪 Improve Unit Testing and Integration Testing Skills
+- 🐳 Learn Docker and Containerization
+- ☁️ Learn Cloud Deployment and CI/CD
+- 🔐 Improve Application Security
+- ⚡ Master Performance Optimization
+- 🤖 Integrate AI Features into Web Applications
+- 🌍 Contribute to Open Source Projects
+- 💼 Land a Remote Full-Stack Developer Position
+- 📚 Read More Software Engineering & System Design Books
 
 ---
 
